@@ -76,7 +76,7 @@ ul li::before{
     height: 26px;
     width: 26px;
     border-radius: 50%;
-    background-image: url("images.png");
+    background-image: url("assets/images.png");
     background-size: cover;
     background-position: center;
     top: 12px;
@@ -89,7 +89,7 @@ ul li.checked{
 }
 
 ul li.checked::before{
-    background: url("images.jpeg");
+    background: url("assets/images.jpeg");
 }
 
 ul li span{
